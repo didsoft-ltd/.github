@@ -26,5 +26,5 @@ Two Windows tools, Elite Proxy Switcher (EPS) and Socks Proxy Checker (SPC), hav
 
 ## Contact
 
-General and business enquiries: info@didsoft.com
-Product support: support@didsoft.com
+- General and business: info@didsoft.com
+- Support: support@didsoft.com
